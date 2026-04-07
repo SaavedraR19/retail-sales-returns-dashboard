@@ -1,0 +1,451 @@
+product_id;category;subcategory;brand;product_name;unit_cost_ars;list_price_ars
+2000;Hogar;Limpieza;Senda;Senda Limpieza 2000;6283;9756
+2001;Jugueteria;Figuras;Senda;Senda Figuras 2001;4722;10915
+2002;Electronica;Audio;Brava;Brava Audio 2002;7275;17441
+2003;Deportes;Equipo;Nova;Nova Equipo 2003;4200;6422
+2004;Belleza;Maquillaje;Rio;Rio Maquillaje 2004;3202;4783
+2005;Belleza;Cuidado personal;Marea;Marea Cuidado personal 2005;5887;9957
+2006;Moda;Indumentaria;Nova;Nova Indumentaria 2006;5994;10566
+2007;Belleza;Cuidado personal;Senda;Senda Cuidado personal 2007;2729;3691
+2008;Hogar;Cocina;Luna;Luna Cocina 2008;4485;6368
+2009;Hogar;Decoracion;Sur;Sur Decoracion 2009;3097;5384
+2010;Moda;Accesorios;Rio;Rio Accesorios 2010;1206;1834
+2011;Electronica;Audio;Brava;Brava Audio 2011;4638;10304
+2012;Hogar;Decoracion;Brava;Brava Decoracion 2012;1786;3776
+2013;Belleza;Perfumeria;Luna;Luna Perfumeria 2013;4361;8141
+2014;Jugueteria;Juegos de mesa;Senda;Senda Juegos de mesa 2014;1565;2735
+2015;Hogar;Decoracion;Marea;Marea Decoracion 2015;2451;5406
+2016;Hogar;Limpieza;Senda;Senda Limpieza 2016;2868;4132
+2017;Moda;Accesorios;Senda;Senda Accesorios 2017;7051;16009
+2018;Electronica;Audio;Nova;Nova Audio 2018;2715;3547
+2019;Electronica;Audio;Delta;Delta Audio 2019;2016;4661
+2020;Belleza;Cuidado personal;Astra;Astra Cuidado personal 2020;4449;6271
+2021;Jugueteria;Educativos;Faro;Faro Educativos 2021;3231;7056
+2022;Jugueteria;Figuras;Pampa;Pampa Figuras 2022;5624;7147
+2023;Hogar;Cocina;Marea;Marea Cocina 2023;2087;4565
+2024;Belleza;Perfumeria;Brava;Brava Perfumeria 2024;4089;7858
+2025;Hogar;Cocina;Astra;Astra Cocina 2025;14161;18011
+2026;Belleza;Perfumeria;Marea;Marea Perfumeria 2026;3192;6832
+2027;Deportes;Equipo;Sur;Sur Equipo 2027;4035;5515
+2028;Hogar;Decoracion;Marea;Marea Decoracion 2028;1460;2732
+2029;Jugueteria;Figuras;Nova;Nova Figuras 2029;2278;3717
+2030;Moda;Calzado;Brava;Brava Calzado 2030;4688;9953
+2031;Hogar;Cocina;Astra;Astra Cocina 2031;3037;6776
+2032;Jugueteria;Figuras;Rio;Rio Figuras 2032;5105;9107
+2033;Jugueteria;Juegos de mesa;Luna;Luna Juegos de mesa 2033;4600;9760
+2034;Deportes;Fitness;Nova;Nova Fitness 2034;1764;4064
+2035;Moda;Accesorios;Senda;Senda Accesorios 2035;6364;12999
+2036;Hogar;Cocina;Delta;Delta Cocina 2036;1838;2978
+2037;Moda;Indumentaria;Senda;Senda Indumentaria 2037;2391;4263
+2038;Belleza;Cuidado personal;Rio;Rio Cuidado personal 2038;4131;6256
+2039;Moda;Indumentaria;Pampa;Pampa Indumentaria 2039;8620;15319
+2040;Belleza;Cuidado personal;Rio;Rio Cuidado personal 2040;2096;3213
+2041;Electronica;Accesorios;Rio;Rio Accesorios 2041;3949;8602
+2042;Electronica;Accesorios;Senda;Senda Accesorios 2042;3967;7741
+2043;Hogar;Limpieza;Rio;Rio Limpieza 2043;5227;10340
+2044;Electronica;Audio;Astra;Astra Audio 2044;6983;9614
+2045;Belleza;Maquillaje;Pampa;Pampa Maquillaje 2045;2915;3649
+2046;Moda;Accesorios;Sur;Sur Accesorios 2046;6352;13705
+2047;Electronica;Audio;Rio;Rio Audio 2047;7568;14180
+2048;Deportes;Outdoor;Astra;Astra Outdoor 2048;9713;22547
+2049;Belleza;Maquillaje;Astra;Astra Maquillaje 2049;4798;8962
+2050;Belleza;Cuidado personal;Nova;Nova Cuidado personal 2050;3970;5943
+2051;Electronica;Audio;Senda;Senda Audio 2051;2804;5757
+2052;Jugueteria;Figuras;Brava;Brava Figuras 2052;1632;3356
+2053;Moda;Calzado;Sur;Sur Calzado 2053;3125;4142
+2054;Belleza;Perfumeria;Andes;Andes Perfumeria 2054;3873;7931
+2055;Deportes;Equipo;Brava;Brava Equipo 2055;3428;5123
+2056;Jugueteria;Figuras;Brava;Brava Figuras 2056;5058;7803
+2057;Belleza;Maquillaje;Brava;Brava Maquillaje 2057;1636;2104
+2058;Belleza;Cuidado personal;Rio;Rio Cuidado personal 2058;3294;6494
+2059;Electronica;Audio;Marea;Marea Audio 2059;10907;22812
+2060;Jugueteria;Educativos;Marea;Marea Educativos 2060;6295;9537
+2061;Electronica;Audio;Pampa;Pampa Audio 2061;5110;11045
+2062;Belleza;Cuidado personal;Rio;Rio Cuidado personal 2062;4514;9598
+2063;Deportes;Equipo;Sur;Sur Equipo 2063;2978;5126
+2064;Hogar;Cocina;Luna;Luna Cocina 2064;1388;1844
+2065;Hogar;Cocina;Senda;Senda Cocina 2065;4682;7361
+2066;Belleza;Cuidado personal;Nova;Nova Cuidado personal 2066;947;1364
+2067;Deportes;Fitness;Nova;Nova Fitness 2067;3044;7161
+2068;Hogar;Cocina;Sur;Sur Cocina 2068;3634;7960
+2069;Jugueteria;Educativos;Andes;Andes Educativos 2069;2847;3815
+2070;Jugueteria;Figuras;Nova;Nova Figuras 2070;12019;22121
+2071;Electronica;Audio;Senda;Senda Audio 2071;9931;15462
+2072;Hogar;Cocina;Rio;Rio Cocina 2072;6426;8270
+2073;Belleza;Maquillaje;Luna;Luna Maquillaje 2073;2189;3548
+2074;Moda;Indumentaria;Rio;Rio Indumentaria 2074;10475;14631
+2075;Electronica;Audio;Marea;Marea Audio 2075;5118;7708
+2076;Deportes;Fitness;Marea;Marea Fitness 2076;2169;3526
+2077;Belleza;Perfumeria;Andes;Andes Perfumeria 2077;3707;6377
+2078;Deportes;Equipo;Andes;Andes Equipo 2078;6169;11035
+2079;Belleza;Maquillaje;Faro;Faro Maquillaje 2079;2619;4841
+2080;Electronica;Accesorios;Astra;Astra Accesorios 2080;3934;6591
+2081;Jugueteria;Educativos;Brava;Brava Educativos 2081;4333;7900
+2082;Deportes;Outdoor;Sur;Sur Outdoor 2082;1987;3439
+2083;Belleza;Perfumeria;Sur;Sur Perfumeria 2083;3138;7403
+2084;Deportes;Equipo;Rio;Rio Equipo 2084;2071;2750
+2085;Jugueteria;Figuras;Pampa;Pampa Figuras 2085;5871;11295
+2086;Electronica;Accesorios;Brava;Brava Accesorios 2086;2210;3255
+2087;Electronica;Accesorios;Nova;Nova Accesorios 2087;4275;7189
+2088;Jugueteria;Juegos de mesa;Brava;Brava Juegos de mesa 2088;1695;3184
+2089;Electronica;Accesorios;Delta;Delta Accesorios 2089;1952;4146
+2090;Belleza;Maquillaje;Brava;Brava Maquillaje 2090;1901;4514
+2091;Electronica;Accesorios;Sur;Sur Accesorios 2091;3105;5644
+2092;Jugueteria;Figuras;Brava;Brava Figuras 2092;4021;6215
+2093;Moda;Calzado;Brava;Brava Calzado 2093;4450;9613
+2094;Deportes;Outdoor;Faro;Faro Outdoor 2094;1374;2068
+2095;Deportes;Equipo;Sur;Sur Equipo 2095;3318;6085
+2096;Moda;Indumentaria;Pampa;Pampa Indumentaria 2096;2410;5359
+2097;Moda;Calzado;Andes;Andes Calzado 2097;4884;8373
+2098;Deportes;Outdoor;Rio;Rio Outdoor 2098;3143;5942
+2099;Jugueteria;Figuras;Senda;Senda Figuras 2099;3483;4833
+2100;Jugueteria;Figuras;Rio;Rio Figuras 2100;2417;3177
+2101;Moda;Indumentaria;Senda;Senda Indumentaria 2101;9401;22414
+2102;Moda;Accesorios;Luna;Luna Accesorios 2102;1797;2616
+2103;Electronica;Audio;Marea;Marea Audio 2103;2922;4780
+2104;Jugueteria;Educativos;Marea;Marea Educativos 2104;3863;7071
+2105;Hogar;Cocina;Senda;Senda Cocina 2105;3171;5329
+2106;Moda;Calzado;Brava;Brava Calzado 2106;2392;3258
+2107;Belleza;Cuidado personal;Andes;Andes Cuidado personal 2107;1344;1984
+2108;Jugueteria;Juegos de mesa;Delta;Delta Juegos de mesa 2108;2489;4524
+2109;Moda;Accesorios;Faro;Faro Accesorios 2109;2148;3769
+2110;Moda;Calzado;Brava;Brava Calzado 2110;9169;19878
+2111;Hogar;Limpieza;Pampa;Pampa Limpieza 2111;12652;20351
+2112;Deportes;Fitness;Luna;Luna Fitness 2112;3541;8255
+2113;Electronica;Audio;Faro;Faro Audio 2113;1681;2648
+2114;Belleza;Perfumeria;Senda;Senda Perfumeria 2114;5464;8912
+2115;Belleza;Maquillaje;Luna;Luna Maquillaje 2115;2123;4971
+2116;Hogar;Decoracion;Astra;Astra Decoracion 2116;2692;5967
+2117;Hogar;Limpieza;Brava;Brava Limpieza 2117;2576;4159
+2118;Deportes;Outdoor;Pampa;Pampa Outdoor 2118;2765;4713
+2119;Deportes;Outdoor;Nova;Nova Outdoor 2119;2996;6647
+2120;Deportes;Equipo;Rio;Rio Equipo 2120;1768;2385
+2121;Electronica;Accesorios;Astra;Astra Accesorios 2121;2475;3932
+2122;Jugueteria;Figuras;Andes;Andes Figuras 2122;6380;11875
+2123;Electronica;Accesorios;Senda;Senda Accesorios 2123;3574;7874
+2124;Moda;Calzado;Nova;Nova Calzado 2124;3901;7409
+2125;Jugueteria;Figuras;Delta;Delta Figuras 2125;1067;1935
+2126;Belleza;Cuidado personal;Sur;Sur Cuidado personal 2126;6132;14450
+2127;Deportes;Fitness;Sur;Sur Fitness 2127;2497;3456
+2128;Electronica;Accesorios;Pampa;Pampa Accesorios 2128;6756;14506
+2129;Jugueteria;Educativos;Astra;Astra Educativos 2129;3963;5533
+2130;Electronica;Smart Home;Marea;Marea Smart Home 2130;2673;5594
+2131;Hogar;Limpieza;Sur;Sur Limpieza 2131;1447;2712
+2132;Electronica;Smart Home;Marea;Marea Smart Home 2132;12042;18717
+2133;Belleza;Cuidado personal;Faro;Faro Cuidado personal 2133;5663;10617
+2134;Moda;Accesorios;Luna;Luna Accesorios 2134;5853;13236
+2135;Deportes;Fitness;Faro;Faro Fitness 2135;9901;17753
+2136;Jugueteria;Juegos de mesa;Astra;Astra Juegos de mesa 2136;4119;5180
+2137;Belleza;Cuidado personal;Rio;Rio Cuidado personal 2137;7660;10074
+2138;Belleza;Perfumeria;Marea;Marea Perfumeria 2138;2798;5533
+2139;Electronica;Smart Home;Faro;Faro Smart Home 2139;5463;11088
+2140;Moda;Calzado;Brava;Brava Calzado 2140;2575;4409
+2141;Moda;Calzado;Rio;Rio Calzado 2141;2760;4221
+2142;Jugueteria;Figuras;Sur;Sur Figuras 2142;3840;7962
+2143;Moda;Accesorios;Nova;Nova Accesorios 2143;1813;2900
+2144;Hogar;Limpieza;Astra;Astra Limpieza 2144;4364;5826
+2145;Jugueteria;Figuras;Nova;Nova Figuras 2145;3067;5278
+2146;Moda;Accesorios;Nova;Nova Accesorios 2146;1220;2281
+2147;Jugueteria;Juegos de mesa;Astra;Astra Juegos de mesa 2147;2831;6682
+2148;Moda;Calzado;Sur;Sur Calzado 2148;3012;5816
+2149;Moda;Calzado;Brava;Brava Calzado 2149;5820;8669
+2150;Electronica;Audio;Marea;Marea Audio 2150;4259;9400
+2151;Electronica;Smart Home;Luna;Luna Smart Home 2151;8072;12796
+2152;Electronica;Audio;Rio;Rio Audio 2152;4847;11406
+2153;Hogar;Cocina;Andes;Andes Cocina 2153;2685;4361
+2154;Moda;Accesorios;Brava;Brava Accesorios 2154;3526;8096
+2155;Electronica;Audio;Faro;Faro Audio 2155;3007;6798
+2156;Electronica;Smart Home;Faro;Faro Smart Home 2156;4762;10684
+2157;Belleza;Maquillaje;Delta;Delta Maquillaje 2157;3763;4874
+2158;Belleza;Perfumeria;Andes;Andes Perfumeria 2158;2577;5740
+2159;Hogar;Limpieza;Faro;Faro Limpieza 2159;3658;7607
+2160;Belleza;Maquillaje;Delta;Delta Maquillaje 2160;4692;7669
+2161;Electronica;Smart Home;Marea;Marea Smart Home 2161;2093;3796
+2162;Electronica;Accesorios;Rio;Rio Accesorios 2162;4334;8607
+2163;Moda;Accesorios;Senda;Senda Accesorios 2163;1528;3568
+2164;Hogar;Decoracion;Senda;Senda Decoracion 2164;6688;14360
+2165;Electronica;Accesorios;Andes;Andes Accesorios 2165;4866;8480
+2166;Belleza;Cuidado personal;Nova;Nova Cuidado personal 2166;8920;17771
+2167;Belleza;Cuidado personal;Rio;Rio Cuidado personal 2167;1970;2884
+2168;Hogar;Decoracion;Luna;Luna Decoracion 2168;6791;11800
+2169;Hogar;Decoracion;Rio;Rio Decoracion 2169;6092;13159
+2170;Jugueteria;Figuras;Pampa;Pampa Figuras 2170;3294;6415
+2171;Belleza;Maquillaje;Rio;Rio Maquillaje 2171;2960;6366
+2172;Hogar;Decoracion;Senda;Senda Decoracion 2172;2005;3682
+2173;Jugueteria;Juegos de mesa;Pampa;Pampa Juegos de mesa 2173;1737;2931
+2174;Electronica;Accesorios;Faro;Faro Accesorios 2174;2409;5068
+2175;Deportes;Fitness;Delta;Delta Fitness 2175;1825;2478
+2176;Belleza;Perfumeria;Astra;Astra Perfumeria 2176;8757;20801
+2177;Moda;Indumentaria;Nova;Nova Indumentaria 2177;1594;3731
+2178;Deportes;Outdoor;Marea;Marea Outdoor 2178;3952;8941
+2179;Jugueteria;Figuras;Marea;Marea Figuras 2179;4627;10489
+2180;Deportes;Fitness;Delta;Delta Fitness 2180;4432;8145
+2181;Jugueteria;Educativos;Delta;Delta Educativos 2181;4651;8477
+2182;Belleza;Perfumeria;Delta;Delta Perfumeria 2182;6127;13437
+2183;Electronica;Audio;Sur;Sur Audio 2183;2849;4489
+2184;Belleza;Cuidado personal;Nova;Nova Cuidado personal 2184;3821;8511
+2185;Belleza;Perfumeria;Senda;Senda Perfumeria 2185;3098;4588
+2186;Belleza;Maquillaje;Pampa;Pampa Maquillaje 2186;7453;16851
+2187;Moda;Calzado;Luna;Luna Calzado 2187;11556;21636
+2188;Deportes;Equipo;Rio;Rio Equipo 2188;1888;4191
+2189;Moda;Indumentaria;Rio;Rio Indumentaria 2189;1191;2164
+2190;Belleza;Maquillaje;Nova;Nova Maquillaje 2190;4979;9708
+2191;Moda;Calzado;Senda;Senda Calzado 2191;6560;15192
+2192;Hogar;Limpieza;Rio;Rio Limpieza 2192;10682;18490
+2193;Jugueteria;Educativos;Luna;Luna Educativos 2193;5463;8213
+2194;Electronica;Smart Home;Luna;Luna Smart Home 2194;7845;10627
+2195;Moda;Calzado;Andes;Andes Calzado 2195;9073;17497
+2196;Hogar;Limpieza;Senda;Senda Limpieza 2196;8149;15913
+2197;Moda;Accesorios;Delta;Delta Accesorios 2197;5911;11608
+2198;Moda;Accesorios;Pampa;Pampa Accesorios 2198;1799;2326
+2199;Electronica;Accesorios;Rio;Rio Accesorios 2199;3624;4644
+2200;Belleza;Maquillaje;Delta;Delta Maquillaje 2200;4294;9789
+2201;Moda;Indumentaria;Delta;Delta Indumentaria 2201;3446;7064
+2202;Moda;Indumentaria;Sur;Sur Indumentaria 2202;3565;4921
+2203;Electronica;Accesorios;Senda;Senda Accesorios 2203;8621;11516
+2204;Belleza;Perfumeria;Pampa;Pampa Perfumeria 2204;2401;3448
+2205;Belleza;Maquillaje;Faro;Faro Maquillaje 2205;5650;12305
+2206;Moda;Accesorios;Brava;Brava Accesorios 2206;4333;9019
+2207;Moda;Calzado;Nova;Nova Calzado 2207;2272;4509
+2208;Moda;Indumentaria;Astra;Astra Indumentaria 2208;2014;4002
+2209;Belleza;Maquillaje;Faro;Faro Maquillaje 2209;1428;3195
+2210;Hogar;Cocina;Luna;Luna Cocina 2210;4756;7769
+2211;Jugueteria;Educativos;Luna;Luna Educativos 2211;3516;5698
+2212;Belleza;Cuidado personal;Luna;Luna Cuidado personal 2212;2312;4021
+2213;Jugueteria;Educativos;Astra;Astra Educativos 2213;1297;3097
+2214;Belleza;Perfumeria;Faro;Faro Perfumeria 2214;4619;8721
+2215;Belleza;Maquillaje;Nova;Nova Maquillaje 2215;3309;6217
+2216;Electronica;Accesorios;Luna;Luna Accesorios 2216;2459;5363
+2217;Hogar;Decoracion;Sur;Sur Decoracion 2217;2143;3118
+2218;Electronica;Audio;Faro;Faro Audio 2218;3193;5480
+2219;Deportes;Outdoor;Marea;Marea Outdoor 2219;4715;9371
+2220;Moda;Accesorios;Luna;Luna Accesorios 2220;3037;7247
+2221;Electronica;Audio;Andes;Andes Audio 2221;1894;2704
+2222;Deportes;Fitness;Luna;Luna Fitness 2222;3526;6240
+2223;Electronica;Audio;Astra;Astra Audio 2223;6471;14828
+2224;Moda;Accesorios;Faro;Faro Accesorios 2224;3722;7758
+2225;Moda;Indumentaria;Andes;Andes Indumentaria 2225;3781;7395
+2226;Belleza;Maquillaje;Marea;Marea Maquillaje 2226;3044;4705
+2227;Jugueteria;Educativos;Faro;Faro Educativos 2227;2232;3271
+2228;Deportes;Outdoor;Andes;Andes Outdoor 2228;2192;3683
+2229;Jugueteria;Juegos de mesa;Andes;Andes Juegos de mesa 2229;1460;2253
+2230;Hogar;Cocina;Marea;Marea Cocina 2230;6972;15197
+2231;Hogar;Cocina;Andes;Andes Cocina 2231;4695;9760
+2232;Jugueteria;Juegos de mesa;Rio;Rio Juegos de mesa 2232;3810;8422
+2233;Jugueteria;Juegos de mesa;Marea;Marea Juegos de mesa 2233;4284;6198
+2234;Electronica;Accesorios;Brava;Brava Accesorios 2234;4388;7049
+2235;Hogar;Cocina;Andes;Andes Cocina 2235;2431;5187
+2236;Hogar;Limpieza;Sur;Sur Limpieza 2236;3045;4379
+2237;Electronica;Audio;Andes;Andes Audio 2237;2805;3976
+2238;Deportes;Outdoor;Brava;Brava Outdoor 2238;14491;24497
+2239;Electronica;Accesorios;Delta;Delta Accesorios 2239;6381;9344
+2240;Belleza;Maquillaje;Senda;Senda Maquillaje 2240;3993;5354
+2241;Deportes;Fitness;Nova;Nova Fitness 2241;7718;12424
+2242;Jugueteria;Figuras;Marea;Marea Figuras 2242;7200;16250
+2243;Moda;Indumentaria;Nova;Nova Indumentaria 2243;1704;2241
+2244;Belleza;Perfumeria;Andes;Andes Perfumeria 2244;3221;6123
+2245;Hogar;Limpieza;Faro;Faro Limpieza 2245;3608;6846
+2246;Deportes;Fitness;Astra;Astra Fitness 2246;5097;9483
+2247;Electronica;Audio;Astra;Astra Audio 2247;3219;5895
+2248;Jugueteria;Educativos;Nova;Nova Educativos 2248;3449;4380
+2249;Deportes;Fitness;Rio;Rio Fitness 2249;2825;3685
+2250;Hogar;Decoracion;Astra;Astra Decoracion 2250;6483;11915
+2251;Jugueteria;Juegos de mesa;Senda;Senda Juegos de mesa 2251;1646;3890
+2252;Belleza;Cuidado personal;Luna;Luna Cuidado personal 2252;2878;4948
+2253;Electronica;Smart Home;Faro;Faro Smart Home 2253;1321;2369
+2254;Belleza;Maquillaje;Luna;Luna Maquillaje 2254;2067;4918
+2255;Jugueteria;Figuras;Rio;Rio Figuras 2255;4335;9303
+2256;Moda;Indumentaria;Faro;Faro Indumentaria 2256;4380;9354
+2257;Deportes;Fitness;Senda;Senda Fitness 2257;3065;5610
+2258;Jugueteria;Educativos;Delta;Delta Educativos 2258;6756;15421
+2259;Moda;Indumentaria;Faro;Faro Indumentaria 2259;7667;14708
+2260;Deportes;Fitness;Rio;Rio Fitness 2260;3505;7028
+2261;Electronica;Smart Home;Luna;Luna Smart Home 2261;4179;9009
+2262;Belleza;Perfumeria;Marea;Marea Perfumeria 2262;2839;4876
+2263;Belleza;Maquillaje;Rio;Rio Maquillaje 2263;5140;12060
+2264;Hogar;Limpieza;Pampa;Pampa Limpieza 2264;1888;4505
+2265;Moda;Indumentaria;Delta;Delta Indumentaria 2265;9776;18821
+2266;Hogar;Decoracion;Faro;Faro Decoracion 2266;6816;10261
+2267;Moda;Accesorios;Senda;Senda Accesorios 2267;1883;4032
+2268;Hogar;Cocina;Brava;Brava Cocina 2268;2359;3823
+2269;Belleza;Maquillaje;Nova;Nova Maquillaje 2269;4590;8784
+2270;Jugueteria;Educativos;Senda;Senda Educativos 2270;3023;4080
+2271;Belleza;Perfumeria;Brava;Brava Perfumeria 2271;4912;10701
+2272;Jugueteria;Juegos de mesa;Brava;Brava Juegos de mesa 2272;2988;7031
+2273;Jugueteria;Figuras;Faro;Faro Figuras 2273;8422;11440
+2274;Electronica;Smart Home;Sur;Sur Smart Home 2274;3658;7650
+2275;Jugueteria;Figuras;Delta;Delta Figuras 2275;13785;30878
+2276;Jugueteria;Figuras;Brava;Brava Figuras 2276;5072;6979
+2277;Electronica;Accesorios;Faro;Faro Accesorios 2277;1733;2658
+2278;Electronica;Accesorios;Senda;Senda Accesorios 2278;11471;19508
+2279;Jugueteria;Educativos;Sur;Sur Educativos 2279;6663;14740
+2280;Moda;Calzado;Brava;Brava Calzado 2280;4488;8157
+2281;Hogar;Limpieza;Nova;Nova Limpieza 2281;5196;7313
+2282;Moda;Calzado;Brava;Brava Calzado 2282;1893;2924
+2283;Belleza;Perfumeria;Senda;Senda Perfumeria 2283;1350;2413
+2284;Moda;Accesorios;Marea;Marea Accesorios 2284;3558;4608
+2285;Moda;Accesorios;Delta;Delta Accesorios 2285;7772;15355
+2286;Moda;Indumentaria;Astra;Astra Indumentaria 2286;4526;5789
+2287;Electronica;Accesorios;Brava;Brava Accesorios 2287;9321;20022
+2288;Electronica;Accesorios;Andes;Andes Accesorios 2288;7530;15767
+2289;Moda;Indumentaria;Sur;Sur Indumentaria 2289;3682;8267
+2290;Electronica;Accesorios;Andes;Andes Accesorios 2290;6982;9994
+2291;Jugueteria;Figuras;Sur;Sur Figuras 2291;8412;16344
+2292;Moda;Indumentaria;Rio;Rio Indumentaria 2292;3484;7484
+2293;Deportes;Outdoor;Astra;Astra Outdoor 2293;3237;5966
+2294;Moda;Calzado;Faro;Faro Calzado 2294;3933;5508
+2295;Jugueteria;Figuras;Pampa;Pampa Figuras 2295;966;1317
+2296;Moda;Indumentaria;Astra;Astra Indumentaria 2296;4248;8270
+2297;Electronica;Accesorios;Faro;Faro Accesorios 2297;5411;9860
+2298;Moda;Calzado;Pampa;Pampa Calzado 2298;3942;9141
+2299;Hogar;Cocina;Senda;Senda Cocina 2299;4401;9721
+2300;Deportes;Outdoor;Brava;Brava Outdoor 2300;3555;7403
+2301;Deportes;Outdoor;Brava;Brava Outdoor 2301;1214;2889
+2302;Moda;Indumentaria;Nova;Nova Indumentaria 2302;9085;18613
+2303;Moda;Accesorios;Faro;Faro Accesorios 2303;2974;4033
+2304;Deportes;Outdoor;Luna;Luna Outdoor 2304;2592;3471
+2305;Jugueteria;Juegos de mesa;Astra;Astra Juegos de mesa 2305;7684;16815
+2306;Belleza;Maquillaje;Pampa;Pampa Maquillaje 2306;6237;10383
+2307;Belleza;Cuidado personal;Delta;Delta Cuidado personal 2307;4231;9786
+2308;Electronica;Audio;Nova;Nova Audio 2308;5559;7705
+2309;Deportes;Equipo;Delta;Delta Equipo 2309;1929;2852
+2310;Electronica;Smart Home;Faro;Faro Smart Home 2310;3483;7451
+2311;Moda;Indumentaria;Marea;Marea Indumentaria 2311;7421;16509
+2312;Jugueteria;Educativos;Marea;Marea Educativos 2312;2509;5638
+2313;Deportes;Outdoor;Rio;Rio Outdoor 2313;2103;2869
+2314;Jugueteria;Figuras;Delta;Delta Figuras 2314;3802;6422
+2315;Belleza;Cuidado personal;Nova;Nova Cuidado personal 2315;3851;7676
+2316;Belleza;Cuidado personal;Senda;Senda Cuidado personal 2316;5199;11992
+2317;Jugueteria;Figuras;Nova;Nova Figuras 2317;1706;2601
+2318;Jugueteria;Figuras;Senda;Senda Figuras 2318;896;1739
+2319;Jugueteria;Educativos;Senda;Senda Educativos 2319;6043;8551
+2320;Hogar;Cocina;Marea;Marea Cocina 2320;2007;4234
+2321;Hogar;Cocina;Marea;Marea Cocina 2321;2603;3635
+2322;Moda;Calzado;Nova;Nova Calzado 2322;1096;2630
+2323;Jugueteria;Educativos;Senda;Senda Educativos 2323;6391;8667
+2324;Moda;Indumentaria;Rio;Rio Indumentaria 2324;4415;8998
+2325;Electronica;Accesorios;Astra;Astra Accesorios 2325;4318;9256
+2326;Jugueteria;Juegos de mesa;Marea;Marea Juegos de mesa 2326;4302;6654
+2327;Jugueteria;Figuras;Rio;Rio Figuras 2327;1173;1810
+2328;Deportes;Fitness;Astra;Astra Fitness 2328;2118;4100
+2329;Belleza;Maquillaje;Sur;Sur Maquillaje 2329;2840;5609
+2330;Jugueteria;Juegos de mesa;Andes;Andes Juegos de mesa 2330;2412;5014
+2331;Belleza;Maquillaje;Brava;Brava Maquillaje 2331;3136;6013
+2332;Hogar;Cocina;Delta;Delta Cocina 2332;4169;6048
+2333;Electronica;Smart Home;Sur;Sur Smart Home 2333;6333;14647
+2334;Moda;Accesorios;Marea;Marea Accesorios 2334;1613;2325
+2335;Jugueteria;Educativos;Marea;Marea Educativos 2335;3623;6884
+2336;Belleza;Cuidado personal;Andes;Andes Cuidado personal 2336;5385;12429
+2337;Electronica;Audio;Pampa;Pampa Audio 2337;2190;5037
+2338;Belleza;Perfumeria;Pampa;Pampa Perfumeria 2338;3275;4726
+2339;Moda;Calzado;Andes;Andes Calzado 2339;4706;7174
+2340;Jugueteria;Educativos;Luna;Luna Educativos 2340;3663;7114
+2341;Jugueteria;Juegos de mesa;Andes;Andes Juegos de mesa 2341;5275;8639
+2342;Electronica;Smart Home;Luna;Luna Smart Home 2342;3836;8019
+2343;Moda;Indumentaria;Rio;Rio Indumentaria 2343;3067;5676
+2344;Electronica;Accesorios;Andes;Andes Accesorios 2344;1910;2972
+2345;Moda;Accesorios;Brava;Brava Accesorios 2345;4171;7185
+2346;Jugueteria;Educativos;Pampa;Pampa Educativos 2346;3847;7866
+2347;Jugueteria;Juegos de mesa;Senda;Senda Juegos de mesa 2347;2109;4540
+2348;Jugueteria;Educativos;Nova;Nova Educativos 2348;5015;8400
+2349;Deportes;Equipo;Delta;Delta Equipo 2349;7313;10024
+2350;Electronica;Smart Home;Sur;Sur Smart Home 2350;2532;4194
+2351;Deportes;Fitness;Rio;Rio Fitness 2351;2440;4819
+2352;Moda;Indumentaria;Brava;Brava Indumentaria 2352;2392;5080
+2353;Deportes;Equipo;Luna;Luna Equipo 2353;1446;3270
+2354;Hogar;Decoracion;Sur;Sur Decoracion 2354;10965;25836
+2355;Jugueteria;Figuras;Nova;Nova Figuras 2355;2844;5286
+2356;Deportes;Equipo;Sur;Sur Equipo 2356;2271;5138
+2357;Moda;Calzado;Luna;Luna Calzado 2357;1959;3039
+2358;Electronica;Audio;Rio;Rio Audio 2358;2941;5569
+2359;Electronica;Accesorios;Luna;Luna Accesorios 2359;2484;4646
+2360;Moda;Calzado;Faro;Faro Calzado 2360;8030;17136
+2361;Deportes;Fitness;Rio;Rio Fitness 2361;1832;3919
+2362;Belleza;Maquillaje;Nova;Nova Maquillaje 2362;1562;2465
+2363;Jugueteria;Juegos de mesa;Nova;Nova Juegos de mesa 2363;4932;11189
+2364;Moda;Indumentaria;Marea;Marea Indumentaria 2364;3432;7809
+2365;Hogar;Decoracion;Pampa;Pampa Decoracion 2365;3221;7539
+2366;Hogar;Limpieza;Astra;Astra Limpieza 2366;4953;8798
+2367;Electronica;Accesorios;Astra;Astra Accesorios 2367;3925;9363
+2368;Electronica;Audio;Delta;Delta Audio 2368;3548;7638
+2369;Belleza;Maquillaje;Senda;Senda Maquillaje 2369;1681;3364
+2370;Electronica;Audio;Luna;Luna Audio 2370;1455;2542
+2371;Belleza;Perfumeria;Delta;Delta Perfumeria 2371;2477;5496
+2372;Deportes;Outdoor;Brava;Brava Outdoor 2372;2005;4268
+2373;Deportes;Fitness;Rio;Rio Fitness 2373;4222;8121
+2374;Belleza;Maquillaje;Andes;Andes Maquillaje 2374;1354;3245
+2375;Jugueteria;Educativos;Faro;Faro Educativos 2375;2847;4375
+2376;Electronica;Accesorios;Senda;Senda Accesorios 2376;3310;6580
+2377;Belleza;Maquillaje;Luna;Luna Maquillaje 2377;3562;5768
+2378;Hogar;Decoracion;Astra;Astra Decoracion 2378;4534;8055
+2379;Deportes;Outdoor;Sur;Sur Outdoor 2379;3042;4988
+2380;Deportes;Fitness;Senda;Senda Fitness 2380;2522;4123
+2381;Hogar;Limpieza;Andes;Andes Limpieza 2381;7219;12152
+2382;Deportes;Equipo;Senda;Senda Equipo 2382;3053;4015
+2383;Deportes;Outdoor;Marea;Marea Outdoor 2383;7947;10298
+2384;Belleza;Cuidado personal;Luna;Luna Cuidado personal 2384;3045;6345
+2385;Belleza;Perfumeria;Sur;Sur Perfumeria 2385;3609;5802
+2386;Moda;Accesorios;Delta;Delta Accesorios 2386;3373;4299
+2387;Jugueteria;Juegos de mesa;Sur;Sur Juegos de mesa 2387;4135;5556
+2388;Jugueteria;Educativos;Nova;Nova Educativos 2388;2890;4263
+2389;Electronica;Accesorios;Faro;Faro Accesorios 2389;3839;5012
+2390;Jugueteria;Educativos;Senda;Senda Educativos 2390;8450;19757
+2391;Belleza;Perfumeria;Pampa;Pampa Perfumeria 2391;6483;12341
+2392;Electronica;Smart Home;Andes;Andes Smart Home 2392;6507;11082
+2393;Jugueteria;Educativos;Senda;Senda Educativos 2393;1741;3243
+2394;Electronica;Audio;Brava;Brava Audio 2394;1903;2626
+2395;Moda;Accesorios;Brava;Brava Accesorios 2395;4104;8442
+2396;Jugueteria;Figuras;Senda;Senda Figuras 2396;5563;13157
+2397;Belleza;Maquillaje;Senda;Senda Maquillaje 2397;2737;3832
+2398;Jugueteria;Figuras;Senda;Senda Figuras 2398;2481;3537
+2399;Jugueteria;Figuras;Senda;Senda Figuras 2399;7837;15462
+2400;Hogar;Cocina;Marea;Marea Cocina 2400;5309;7564
+2401;Jugueteria;Figuras;Sur;Sur Figuras 2401;6515;9088
+2402;Deportes;Equipo;Faro;Faro Equipo 2402;2856;5772
+2403;Belleza;Cuidado personal;Astra;Astra Cuidado personal 2403;2735;5365
+2404;Deportes;Outdoor;Rio;Rio Outdoor 2404;6136;9206
+2405;Electronica;Smart Home;Marea;Marea Smart Home 2405;3151;6922
+2406;Deportes;Equipo;Pampa;Pampa Equipo 2406;2602;3567
+2407;Jugueteria;Educativos;Nova;Nova Educativos 2407;2203;3596
+2408;Jugueteria;Educativos;Delta;Delta Educativos 2408;2748;5770
+2409;Moda;Indumentaria;Senda;Senda Indumentaria 2409;5892;11525
+2410;Hogar;Cocina;Brava;Brava Cocina 2410;1587;3079
+2411;Belleza;Maquillaje;Nova;Nova Maquillaje 2411;5146;10494
+2412;Jugueteria;Educativos;Delta;Delta Educativos 2412;2466;4916
+2413;Belleza;Perfumeria;Rio;Rio Perfumeria 2413;3243;7314
+2414;Jugueteria;Educativos;Faro;Faro Educativos 2414;3360;6398
+2415;Jugueteria;Juegos de mesa;Marea;Marea Juegos de mesa 2415;3225;5520
+2416;Moda;Calzado;Faro;Faro Calzado 2416;3109;6625
+2417;Jugueteria;Figuras;Brava;Brava Figuras 2417;2852;4415
+2418;Moda;Accesorios;Brava;Brava Accesorios 2418;2659;5646
+2419;Jugueteria;Educativos;Delta;Delta Educativos 2419;7524;11828
+2420;Electronica;Accesorios;Faro;Faro Accesorios 2420;3691;6653
+2421;Hogar;Decoracion;Delta;Delta Decoracion 2421;3397;7134
+2422;Hogar;Decoracion;Brava;Brava Decoracion 2422;2554;5036
+2423;Moda;Indumentaria;Sur;Sur Indumentaria 2423;2909;3923
+2424;Jugueteria;Educativos;Brava;Brava Educativos 2424;2559;4513
+2425;Electronica;Accesorios;Delta;Delta Accesorios 2425;5547;12113
+2426;Jugueteria;Juegos de mesa;Nova;Nova Juegos de mesa 2426;2406;5765
+2427;Jugueteria;Juegos de mesa;Marea;Marea Juegos de mesa 2427;1058;1890
+2428;Jugueteria;Educativos;Pampa;Pampa Educativos 2428;3760;5072
+2429;Deportes;Equipo;Rio;Rio Equipo 2429;3122;5217
+2430;Electronica;Audio;Senda;Senda Audio 2430;2638;4784
+2431;Deportes;Equipo;Luna;Luna Equipo 2431;6011;8021
+2432;Hogar;Decoracion;Marea;Marea Decoracion 2432;810;1818
+2433;Hogar;Limpieza;Nova;Nova Limpieza 2433;8664;16198
+2434;Belleza;Cuidado personal;Brava;Brava Cuidado personal 2434;6503;11241
+2435;Deportes;Equipo;Astra;Astra Equipo 2435;2577;4398
+2436;Belleza;Perfumeria;Nova;Nova Perfumeria 2436;2841;3644
+2437;Moda;Calzado;Senda;Senda Calzado 2437;4805;8873
+2438;Moda;Calzado;Pampa;Pampa Calzado 2438;4876;8762
+2439;Belleza;Maquillaje;Sur;Sur Maquillaje 2439;2569;4233
+2440;Deportes;Outdoor;Andes;Andes Outdoor 2440;1496;3003
+2441;Belleza;Perfumeria;Delta;Delta Perfumeria 2441;11644;20059
+2442;Electronica;Smart Home;Brava;Brava Smart Home 2442;6160;11750
+2443;Deportes;Fitness;Rio;Rio Fitness 2443;3969;9001
+2444;Jugueteria;Juegos de mesa;Brava;Brava Juegos de mesa 2444;4011;6692
+2445;Jugueteria;Juegos de mesa;Senda;Senda Juegos de mesa 2445;5124;8750
+2446;Jugueteria;Figuras;Brava;Brava Figuras 2446;5473;12291
+2447;Electronica;Accesorios;Andes;Andes Accesorios 2447;1156;1921
+2448;Deportes;Fitness;Pampa;Pampa Fitness 2448;3002;5269
+2449;Electronica;Audio;Sur;Sur Audio 2449;2835;6155

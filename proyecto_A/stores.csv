@@ -1,0 +1,19 @@
+store_id;store_name;province;city
+1;Sucursal 01;CABA;Flores
+2;Sucursal 02;Corrientes;Corrientes
+3;Sucursal 03;Chaco;Presidencia Roque Saenz Pena
+4;Sucursal 04;Entre Rios;Parana
+5;Sucursal 05;Entre Rios;Parana
+6;Sucursal 06;Rio Negro;Bariloche
+7;Sucursal 07;CABA;Recoleta
+8;Sucursal 08;Chaco;Presidencia Roque Saenz Pena
+9;Sucursal 09;Cordoba;Rio Cuarto
+10;Sucursal 10;CABA;Flores
+11;Sucursal 11;Salta;Tartagal
+12;Sucursal 12;San Juan;San Juan
+13;Sucursal 13;Corrientes;Corrientes
+14;Sucursal 14;Corrientes;Corrientes
+15;Sucursal 15;Corrientes;Corrientes
+16;Sucursal 16;Neuquen;San Martin de los Andes
+17;Sucursal 17;Salta;Tartagal
+18;Sucursal 18;CABA;Palermo
