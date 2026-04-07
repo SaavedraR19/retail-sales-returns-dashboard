@@ -73,9 +73,8 @@ SQL (PostgreSQL / MySQL)
 Power BI
 DAX
 Data Modeling (Star Schema)
-📸 Dashboard Preview
 
-(Acá podés subir las imágenes que me mandaste)
+
 
  Repository Structure
 project/
